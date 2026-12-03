@@ -6,7 +6,8 @@ staff roles with an audit log, and an AI business assistant.
 
 Stack: React + Vite + TypeScript + Tailwind, Supabase (Postgres, Auth, Storage, Edge Functions), Vercel.
 # DEMO LOGIN
-email:salauddinchowdhury736@gmail.com
+email: salauddinchowdhury736@gmail.com
+
 pass:121waza@
 
 ## How the codes work
